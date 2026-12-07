@@ -1,0 +1,22 @@
+name: intl_demo
+description: "Учебный проект"
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  package_a:
+    path: packages/package_a
+  package_b:
+    path: packages/package_b
+  intl: ^0.19.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+dependency_overrides:
+  intl: 0.19.0
+flutter:
+  uses-material-design: true

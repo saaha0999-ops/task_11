@@ -1,0 +1,13 @@
+name: workspace
+packages:
+  - app
+  - packages/**
+scripts:
+  get:
+    run: melos exec -- flutter pub get
+    description: Выполнить pub get во всех пакетах
+  test:
+    run: melos exec -c 1 -- flutter test
+    description: Запустить тесты во всех пакетах
+    packageFilters:
+      dirExists: test

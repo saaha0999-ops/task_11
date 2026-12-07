@@ -1,0 +1,7 @@
+name: my_math_kit
+description: "Небольшой набор математических функций: НОД, факториал и процентные вычисления для приложений на Dart и Flutter."
+repository: https://github.com/company/my_math_kit
+issue_tracker: https://github.com/company/my_math_kit/issues
+version: 1.0.0
+environment:
+  sdk: ">=3.3.0 <4.0.0"

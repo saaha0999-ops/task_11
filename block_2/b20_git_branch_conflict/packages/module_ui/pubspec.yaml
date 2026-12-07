@@ -1,0 +1,11 @@
+name: module_ui
+description: "Модуль UI"
+publish_to: "none"
+version: 1.0.0
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  kit:
+    git:
+      url: https://github.com/company/kit.git
+      ref: feature/b
