@@ -1,0 +1,20 @@
+name: hosted_demo
+description: "Учебный проект"
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  internal_auth:
+    hosted:
+      name: internal_auth
+      url: https://company.jfrog.io/artifactory/api/pub/flutter-local
+    version: ^2.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+flutter:
+  uses-material-design: true

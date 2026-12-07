@@ -1,0 +1,8 @@
+name: library_b
+description: "Библиотека B"
+publish_to: "none"
+version: 1.0.0
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  crypto: ^2.1.0
